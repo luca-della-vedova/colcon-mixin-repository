@@ -10,7 +10,8 @@
             "cmake-args": ["-DCMAKE_BUILD_TYPE=RelWithDebInfo"]
         },
         "release": {
-            "cmake-args": ["-DCMAKE_BUILD_TYPE=Release"]
+            "cmake-args": ["-DCMAKE_BUILD_TYPE=Release"],
+            "cargo-args": ["--release"]
         }
     }
 }
